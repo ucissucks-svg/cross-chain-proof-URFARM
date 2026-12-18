@@ -1,0 +1,33 @@
+Compiling 1 files with Solc 0.8.35
+Solc 0.8.35 finished in 242.78ms
+Compiler run successful!
+Warning: Solidity metadata contains absolute filesystem paths that may reveal information about your local system when published. Review the metadata before sharing or verifying these artifacts.
+
+Ran 5 tests for foundry/poc/I8200MainnetForkPoC.t.sol:I8200MainnetForkPoC
+[PASS] test_1_mainnetStatePreconditions() (gas: 202667)
+Logs:
+  fork block number: 26654870
+
+[PASS] test_2_192_forgedTransferRequest_viaExecuteAdapter() (gas: 536542)
+Logs:
+  fork block number: 26654870
+  fork block timestamp: 1797568391
+  settlementAllowedAt before: 1797004355
+  LINK before: 98767241393741398
+  LINK spent on CCIP fee: 66814882163439674
+  state after: 3
+
+[PASS] test_3_192_forgedTransferSent_phantomDelivery() (gas: 632066)
+Logs:
+  settlementAllowedAt after phantom delivery: 1797568991
+
+[PASS] test_4_197_crossChainPaused_routerBlocked_executeAdapterBypass() (gas: 614206)
+Logs:
+  globalPauseMask after: 256
+  state after executeAdapter while paused: 3
+  settlementAllowedAt after executeAdapter while paused: 115792089237316195423570985008687907853269984665640564039457584007913129639935
+
+[PASS] test_5_outsider_cannot_executeAdapter() (gas: 79671)
+Suite result: ok. 5 passed; 0 failed; 0 skipped; finished in 11.62s (35.19s CPU time)
+
+Ran 1 test suite in 11.62s (11.62s CPU time): 5 tests passed, 0 failed, 0 skipped (5 total tests)

@@ -1,0 +1,34 @@
+Compiling 1 files with Solc 0.8.35
+Solc 0.8.35 finished in 272.69ms
+Compiler run successful with warnings:
+Warning (2072): Unused local variable.
+   --> foundry/poc/I8200MainnetForkPoC.t.sol:208:9:
+    |
+208 |         ICoreFork core = ICoreFork(CORE);
+    |         ^^^^^^^^^^^^^^
+
+Warning: Solidity metadata contains absolute filesystem paths that may reveal information about your local system when published. Review the metadata before sharing or verifying these artifacts.
+
+Ran 5 tests for foundry/poc/I8200MainnetForkPoC.t.sol:I8200MainnetForkPoC
+[PASS] test_1_mainnetStatePreconditions() (gas: 202667)
+Logs:
+  fork block number: 26654840
+
+[PASS] test_2_192_forgedTransferRequest_viaExecuteAdapter() (gas: 536547)
+Logs:
+  fork block number: 26654840
+  fork block timestamp: 1797568031
+  settlementAllowedAt before: 1797004355
+  LINK before: 98767241393741398
+  LINK spent on CCIP fee: 66814882163439674
+  state after: 3
+
+[PASS] test_3_192_forgedTransferSent_phantomDelivery() (gas: 632066)
+Logs:
+  settlementAllowedAt after phantom delivery: 1797568631
+
+[PASS] test_4_197_crossChainPaused_routerBlocked_executeAdapterBypass() (gas: 584637)
+[PASS] test_5_outsider_cannot_executeAdapter() (gas: 79671)
+Suite result: ok. 5 passed; 0 failed; 0 skipped; finished in 14.35s (43.99s CPU time)
+
+Ran 1 test suite in 14.35s (14.35s CPU time): 5 tests passed, 0 failed, 0 skipped (5 total tests)

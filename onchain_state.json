@@ -1,0 +1,394 @@
+{
+ "blockNumber": 26654669,
+ "timestamp": 1797565955,
+ "core": {
+  "accountingChainId": 1,
+  "crossChainRouter": "0x80226fc0ee2b096224eeac085bb9a8cba1146f7d",
+  "crossChainToken": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+  "crossChainFeeToken": "0x514910771af9ca656af840dff83e8264ecf986ca",
+  "crossChainGasLimit": 600000,
+  "globalPauseMask": 0,
+  "navRequestCooldown": 600
+ },
+ "ccipSelectors": {
+  "1": 0,
+  "10": 0,
+  "56": 0,
+  "137": 0,
+  "43114": 0,
+  "8453": 0,
+  "59144": 0,
+  "534352": 0,
+  "42220": 0,
+  "1284": 0,
+  "250": 0,
+  "100": 0,
+  "11155111": 0,
+  "421614": 0,
+  "42161": 4949039107694359620
+ },
+ "vaults": {
+  "0x0e2bab1cbe0182b2b7d61244ff3815b2962dce26": {
+   "curator": "0x73730abf890cb62308f97cc5d1f4803301e0fd5c",
+   "asset": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+   "totalSupply": 482171807419920168,
+   "settlementAllowedAt": 1786627823,
+   "activeOracleRequestId": 0,
+   "isInvalidPrice": false,
+   "ccState": 0,
+   "ccOutboxExists": 0,
+   "crossChainAdapter": "0xec2d0fd251821048dbd1f2d7b3817e6ab16fcc52",
+   "linkBal": 100000000000000000,
+   "usdcBal": 9646
+  },
+  "0x2a6ff700dd98002aea64cb2c07588e3fd025b852": {
+   "curator": "0x73730abf890cb62308f97cc5d1f4803301e0fd5c",
+   "asset": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+   "totalSupply": 0,
+   "settlementAllowedAt": 0,
+   "activeOracleRequestId": 0,
+   "isInvalidPrice": false,
+   "ccState": 0,
+   "ccOutboxExists": 0,
+   "crossChainAdapter": "0xec2d0fd251821048dbd1f2d7b3817e6ab16fcc52",
+   "linkBal": 0,
+   "usdcBal": 0
+  },
+  "0x406a69a47575ccf29444b7ff84d0189decbaa924": {
+   "curator": "0x73730abf890cb62308f97cc5d1f4803301e0fd5c",
+   "asset": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+   "totalSupply": 11028880625519648552,
+   "settlementAllowedAt": 1797515543,
+   "activeOracleRequestId": 0,
+   "isInvalidPrice": false,
+   "ccState": 0,
+   "ccOutboxExists": 0,
+   "crossChainAdapter": "0xec2d0fd251821048dbd1f2d7b3817e6ab16fcc52",
+   "linkBal": 0,
+   "usdcBal": 11476912
+  },
+  "0x4bfebf70ee021348a32b75270979bb0759ad626f": {
+   "curator": "0x92b047d2e4072f131ef25afbac438359f7bbfce9",
+   "asset": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+   "totalSupply": 0,
+   "settlementAllowedAt": 0,
+   "activeOracleRequestId": 0,
+   "isInvalidPrice": false,
+   "ccState": 0,
+   "ccOutboxExists": 0,
+   "crossChainAdapter": "0xec2d0fd251821048dbd1f2d7b3817e6ab16fcc52",
+   "linkBal": 0,
+   "usdcBal": 0
+  },
+  "0x57e9df3ace55ad3759c9809b037eb987b843c072": {
+   "curator": "0x73730abf890cb62308f97cc5d1f4803301e0fd5c",
+   "asset": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+   "totalSupply": 0,
+   "settlementAllowedAt": 0,
+   "activeOracleRequestId": 0,
+   "isInvalidPrice": false,
+   "ccState": 0,
+   "ccOutboxExists": 0,
+   "crossChainAdapter": "0xec2d0fd251821048dbd1f2d7b3817e6ab16fcc52",
+   "linkBal": 0,
+   "usdcBal": 0
+  },
+  "0x5d5ef95f6cf3b405466420aeffdc07cde4c88529": {
+   "curator": "0x73730abf890cb62308f97cc5d1f4803301e0fd5c",
+   "asset": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+   "totalSupply": 0,
+   "settlementAllowedAt": 0,
+   "activeOracleRequestId": 0,
+   "isInvalidPrice": false,
+   "ccState": 0,
+   "ccOutboxExists": 0,
+   "crossChainAdapter": "0xec2d0fd251821048dbd1f2d7b3817e6ab16fcc52",
+   "linkBal": 0,
+   "usdcBal": 0
+  },
+  "0x6b19ff4c612daa66cd29dc2072d922396d924b98": {
+   "curator": "0x73730abf890cb62308f97cc5d1f4803301e0fd5c",
+   "asset": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+   "totalSupply": 7101975603592733022,
+   "settlementAllowedAt": 1797004355,
+   "activeOracleRequestId": 0,
+   "isInvalidPrice": false,
+   "ccState": 0,
+   "ccOutboxExists": 0,
+   "crossChainAdapter": "0xec2d0fd251821048dbd1f2d7b3817e6ab16fcc52",
+   "linkBal": 98767241393741398,
+   "usdcBal": 2292981
+  },
+  "0x758a0f7cd23785c6e6c19540e35138d6c09853e9": {
+   "curator": "0x73730abf890cb62308f97cc5d1f4803301e0fd5c",
+   "asset": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+   "totalSupply": 119860796400000000,
+   "settlementAllowedAt": 1797443759,
+   "activeOracleRequestId": 0,
+   "isInvalidPrice": false,
+   "ccState": 0,
+   "ccOutboxExists": 0,
+   "crossChainAdapter": "0xec2d0fd251821048dbd1f2d7b3817e6ab16fcc52",
+   "linkBal": 0,
+   "usdcBal": 0
+  },
+  "0x820b7a4479a7590b8f88b686ef4408228963522c": {
+   "curator": "0x92b047d2e4072f131ef25afbac438359f7bbfce9",
+   "asset": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+   "totalSupply": 0,
+   "settlementAllowedAt": 0,
+   "activeOracleRequestId": 0,
+   "isInvalidPrice": false,
+   "ccState": 0,
+   "ccOutboxExists": 0,
+   "crossChainAdapter": "0xec2d0fd251821048dbd1f2d7b3817e6ab16fcc52",
+   "linkBal": 0,
+   "usdcBal": 0
+  },
+  "0x8cda6720d5dc56a3da158cb735595d65d98f9ed9": {
+   "curator": "0x62d2120854da773de318aa79768f57f02a88efd1",
+   "asset": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+   "totalSupply": 3996507691832023804,
+   "settlementAllowedAt": 1793634743,
+   "activeOracleRequestId": 0,
+   "isInvalidPrice": false,
+   "ccState": 0,
+   "ccOutboxExists": 0,
+   "crossChainAdapter": "0xec2d0fd251821048dbd1f2d7b3817e6ab16fcc52",
+   "linkBal": 0,
+   "usdcBal": 1758373
+  },
+  "0x8d5348469858b9d0a63f90aaa39cf94ec0fa1571": {
+   "curator": "0x3ae2162f234ee0debdf626aabef32dea4b7a8458",
+   "asset": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+   "totalSupply": 9004628485364770840792,
+   "settlementAllowedAt": 1794908915,
+   "activeOracleRequestId": 0,
+   "isInvalidPrice": false,
+   "ccState": 0,
+   "ccOutboxExists": 0,
+   "crossChainAdapter": "0xec2d0fd251821048dbd1f2d7b3817e6ab16fcc52",
+   "linkBal": 0,
+   "usdcBal": 0
+  },
+  "0x9c6b9c54ae0d582f09d0c2e393bc962a2b4c795e": {
+   "curator": "0x52e68418f96dd9a9b671d130ceb5e77110a66b81",
+   "asset": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+   "totalSupply": 0,
+   "settlementAllowedAt": 0,
+   "activeOracleRequestId": 0,
+   "isInvalidPrice": false,
+   "ccState": 0,
+   "ccOutboxExists": 0,
+   "crossChainAdapter": "0xec2d0fd251821048dbd1f2d7b3817e6ab16fcc52",
+   "linkBal": 0,
+   "usdcBal": 0
+  },
+  "0xa2c1f77f524ee53fce6b30c1f853b2039563c832": {
+   "curator": "0x3e14ee105d4b88827fc94989fce732ee7be6570c",
+   "asset": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+   "totalSupply": 138120917781998926092169,
+   "settlementAllowedAt": 1797517319,
+   "activeOracleRequestId": 0,
+   "isInvalidPrice": false,
+   "ccState": 0,
+   "ccOutboxExists": 0,
+   "crossChainAdapter": "0xec2d0fd251821048dbd1f2d7b3817e6ab16fcc52",
+   "linkBal": 0,
+   "usdcBal": 0
+  },
+  "0xba1f4714fce392f060ea26fbd89be19edf9bb467": {
+   "curator": "0x73730abf890cb62308f97cc5d1f4803301e0fd5c",
+   "asset": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+   "totalSupply": 0,
+   "settlementAllowedAt": 0,
+   "activeOracleRequestId": 0,
+   "isInvalidPrice": false,
+   "ccState": 0,
+   "ccOutboxExists": 0,
+   "crossChainAdapter": "0xec2d0fd251821048dbd1f2d7b3817e6ab16fcc52",
+   "linkBal": 0,
+   "usdcBal": 0
+  },
+  "0xbac6712ed41296158e7a4410bcffae91cd4cd0de": {
+   "curator": "0x73730abf890cb62308f97cc5d1f4803301e0fd5c",
+   "asset": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+   "totalSupply": 0,
+   "settlementAllowedAt": 0,
+   "activeOracleRequestId": 0,
+   "isInvalidPrice": false,
+   "ccState": 0,
+   "ccOutboxExists": 0,
+   "crossChainAdapter": "0xec2d0fd251821048dbd1f2d7b3817e6ab16fcc52",
+   "linkBal": 100000000000000000,
+   "usdcBal": 0
+  },
+  "0xbebb9d787504e6298bcc56871aab139bc0fec44f": {
+   "curator": "0x73730abf890cb62308f97cc5d1f4803301e0fd5c",
+   "asset": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+   "totalSupply": 0,
+   "settlementAllowedAt": 0,
+   "activeOracleRequestId": 0,
+   "isInvalidPrice": false,
+   "ccState": 0,
+   "ccOutboxExists": 0,
+   "crossChainAdapter": "0xec2d0fd251821048dbd1f2d7b3817e6ab16fcc52",
+   "linkBal": 0,
+   "usdcBal": 0
+  },
+  "0xc490e43181043bae006d3fde42c71ed2cb675628": {
+   "curator": "0x73730abf890cb62308f97cc5d1f4803301e0fd5c",
+   "asset": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+   "totalSupply": 1997881140000000000,
+   "settlementAllowedAt": 1786630691,
+   "activeOracleRequestId": 0,
+   "isInvalidPrice": true,
+   "ccState": 0,
+   "ccOutboxExists": 0,
+   "crossChainAdapter": "0xec2d0fd251821048dbd1f2d7b3817e6ab16fcc52",
+   "linkBal": 197777863693358485,
+   "usdcBal": 0
+  },
+  "0xd1c832c2d565d00243ec36b2fb8afd0889d59335": {
+   "curator": "0x88a97ae1097f5f36c505142eba4fdcd5bdc5bb51",
+   "asset": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+   "totalSupply": 5265342558485239,
+   "settlementAllowedAt": 1795126895,
+   "activeOracleRequestId": 0,
+   "isInvalidPrice": false,
+   "ccState": 0,
+   "ccOutboxExists": 0,
+   "crossChainAdapter": "0xec2d0fd251821048dbd1f2d7b3817e6ab16fcc52",
+   "linkBal": 0,
+   "usdcBal": 4987
+  },
+  "0xe2ad6670cc26f68d14846e17ae3d3f220ed2b3db": {
+   "curator": "0xc67b059c9a3cc4298577342ff857461e917aaf4e",
+   "asset": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+   "totalSupply": 122490436185600000000000,
+   "settlementAllowedAt": 1797358439,
+   "activeOracleRequestId": 0,
+   "isInvalidPrice": false,
+   "ccState": 0,
+   "ccOutboxExists": 0,
+   "crossChainAdapter": "0xec2d0fd251821048dbd1f2d7b3817e6ab16fcc52",
+   "linkBal": 0,
+   "usdcBal": 7390048
+  },
+  "0xe84f0b7cbfe70fa6faefeaff0c340a6ba2a60525": {
+   "curator": "0x73730abf890cb62308f97cc5d1f4803301e0fd5c",
+   "asset": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+   "totalSupply": 999833110000000000,
+   "settlementAllowedAt": 1796233175,
+   "activeOracleRequestId": 0,
+   "isInvalidPrice": false,
+   "ccState": 0,
+   "ccOutboxExists": 0,
+   "crossChainAdapter": "0xec2d0fd251821048dbd1f2d7b3817e6ab16fcc52",
+   "linkBal": 0,
+   "usdcBal": 1000000
+  },
+  "0xebb9fdadd7fd5ba1f447a0c97779654900806734": {
+   "curator": "0x92b047d2e4072f131ef25afbac438359f7bbfce9",
+   "asset": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+   "totalSupply": 0,
+   "settlementAllowedAt": 0,
+   "activeOracleRequestId": 0,
+   "isInvalidPrice": false,
+   "ccState": 0,
+   "ccOutboxExists": 0,
+   "crossChainAdapter": "0xec2d0fd251821048dbd1f2d7b3817e6ab16fcc52",
+   "linkBal": 0,
+   "usdcBal": 0
+  },
+  "0xf83cdbbc37d58fd383cf50a1a513be211b6fb158": {
+   "curator": "0x73730abf890cb62308f97cc5d1f4803301e0fd5c",
+   "asset": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+   "totalSupply": 9702066002030858157,
+   "settlementAllowedAt": 1797003875,
+   "activeOracleRequestId": 0,
+   "isInvalidPrice": false,
+   "ccState": 0,
+   "ccOutboxExists": 0,
+   "crossChainAdapter": "0xec2d0fd251821048dbd1f2d7b3817e6ab16fcc52",
+   "linkBal": 0,
+   "usdcBal": 3850289
+  }
+ },
+ "holders": {
+  "0x0e2bab1cbe0182b2b7d61244ff3815b2962dce26": {
+   "0xfd98422fa15ffda7513f9d17bed099ffb74ce0a0": 115792089237316195423570985008687907853269984665640564039457584007913129639935
+  },
+  "0xebb9fdadd7fd5ba1f447a0c97779654900806734": {
+   "0xb920e45b939707d803272971021bd23404adcd23": 115792089237316195423570985008687907853269984665640564039457584007913129639935
+  },
+  "0x820b7a4479a7590b8f88b686ef4408228963522c": {
+   "0xb920e45b939707d803272971021bd23404adcd23": 115792089237316195423570985008687907853269984665640564039457584007913129639935
+  },
+  "0xe84f0b7cbfe70fa6faefeaff0c340a6ba2a60525": {
+   "0x48fefeaac70a26ab796c198d01460af79f0e75f8": 115792089237316195423570985008687907853269984665640564039457584007913129639935
+  },
+  "0x8d5348469858b9d0a63f90aaa39cf94ec0fa1571": {
+   "0x9885edcdf6c16369e6017de506fd9a563bf93217": 115792089237316195423570985008687907853269984665640564039457584007913129639935
+  },
+  "0xf83cdbbc37d58fd383cf50a1a513be211b6fb158": {
+   "0x59bd6877f98e5de1ae48258a87a13e2a9473eb43": 14474011154664524427946373126085988481658748083205070504932198000989141204995,
+   "0x2ab1ab42a102735b79db03ff5fbbfa4fd63c414d": 14474011154664524427946373126085988481658748083205070504932198000989141204999,
+   "0xfd98422fa15ffda7513f9d17bed099ffb74ce0a0": 115792089237316195423570985008687907853269984665640564039457584007913129639935
+  },
+  "0x5d5ef95f6cf3b405466420aeffdc07cde4c88529": {
+   "0x48fefeaac70a26ab796c198d01460af79f0e75f8": 115792089237316195423570985008687907853269984665640564039457584007913129639935
+  },
+  "0x6b19ff4c612daa66cd29dc2072d922396d924b98": {
+   "0x2ab1ab42a102735b79db03ff5fbbfa4fd63c414d": 14474011154664524427946373126085988481658748083205070504932198000989141204995,
+   "0xfd98422fa15ffda7513f9d17bed099ffb74ce0a0": 115792089237316195423570985008687907853269984665640564039457584007913129639935
+  },
+  "0x4bfebf70ee021348a32b75270979bb0759ad626f": {
+   "0xb920e45b939707d803272971021bd23404adcd23": 115792089237316195423570985008687907853269984665640564039457584007913129639935
+  },
+  "0xbebb9d787504e6298bcc56871aab139bc0fec44f": {
+   "0x2ab1ab42a102735b79db03ff5fbbfa4fd63c414d": 14474011154664524427946373126085988481658748083205070504932198000989141205003,
+   "0xfd98422fa15ffda7513f9d17bed099ffb74ce0a0": 115792089237316195423570985008687907853269984665640564039457584007913129639935
+  },
+  "0xbac6712ed41296158e7a4410bcffae91cd4cd0de": {
+   "0x2ab1ab42a102735b79db03ff5fbbfa4fd63c414d": 115792089237316195423570985008687907853269984665640564039457584007913129639935
+  },
+  "0xd1c832c2d565d00243ec36b2fb8afd0889d59335": {
+   "0xe53a646a7aef9a2247f22cb9fe7fafba34a7b954": 115792089237316195423570985008687907853269984665640564039457584007913129639935
+  },
+  "0xc490e43181043bae006d3fde42c71ed2cb675628": {
+   "0x2ab1ab42a102735b79db03ff5fbbfa4fd63c414d": 14474011154664524427946373126085988481658748083205070504932198000989141204995,
+   "0xfd98422fa15ffda7513f9d17bed099ffb74ce0a0": 115792089237316195423570985008687907853269984665640564039457584007913129639935
+  },
+  "0xe2ad6670cc26f68d14846e17ae3d3f220ed2b3db": {
+   "0x2b0b23e02abbebffb6de7105d5ba5a0cc09fcdd7": 115792089237316195423570985008687907853269984665640564039457584007913129639935
+  },
+  "0x406a69a47575ccf29444b7ff84d0189decbaa924": {
+   "0xe53a646a7aef9a2247f22cb9fe7fafba34a7b954": 43422033463993573283839119378257965444976244249615211514796594002967423614991,
+   "0xfd98422fa15ffda7513f9d17bed099ffb74ce0a0": 115792089237316195423570985008687907853269984665640564039457584007913129639935
+  },
+  "0x57e9df3ace55ad3759c9809b037eb987b843c072": {
+   "0xe53a646a7aef9a2247f22cb9fe7fafba34a7b954": 14474011154664524427946373126085988481658748083205070504932198000989141205003,
+   "0xfd98422fa15ffda7513f9d17bed099ffb74ce0a0": 115792089237316195423570985008687907853269984665640564039457584007913129639935
+  },
+  "0xa2c1f77f524ee53fce6b30c1f853b2039563c832": {
+   "0xea5a0514cc0b7ad227ac77bd86a68774696b5ca8": 115792089237316195423570985008687907853269984665640564039457584007913129639935
+  },
+  "0x2a6ff700dd98002aea64cb2c07588e3fd025b852": {
+   "0xe53a646a7aef9a2247f22cb9fe7fafba34a7b954": 14474011154664524427946373126085988481658748083205070504932198000989141205003,
+   "0xfd98422fa15ffda7513f9d17bed099ffb74ce0a0": 115792089237316195423570985008687907853269984665640564039457584007913129639935
+  },
+  "0x758a0f7cd23785c6e6c19540e35138d6c09853e9": {
+   "0x48fefeaac70a26ab796c198d01460af79f0e75f8": 115792089237316195423570985008687907853269984665640564039457584007913129639935
+  },
+  "0xba1f4714fce392f060ea26fbd89be19edf9bb467": {
+   "0x48fefeaac70a26ab796c198d01460af79f0e75f8": 115792089237316195423570985008687907853269984665640564039457584007913129639935
+  },
+  "0x8cda6720d5dc56a3da158cb735595d65d98f9ed9": {
+   "0x5226801878c72dc859865d3297c99483e4a9d885": 115792089237316195423570985008687907853269984665640564039457584007913129639935
+  },
+  "0x9c6b9c54ae0d582f09d0c2e393bc962a2b4c795e": {
+   "0xc2a27897f7721f3a8ef14c5b8fee0cdf5acce5c2": 115792089237316195423570985008687907853269984665640564039457584007913129639935
+  }
+ }
+}
